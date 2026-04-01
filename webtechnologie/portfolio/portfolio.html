@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akan Shenses - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <header class="py-3 border-bottom border-secondary">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-center">
+            <h1 class="h3 mb-0 text-accent">Akan Shenses</h1>
+            <nav class="mt-3 mt-md-0">
+                <a href="index.html" class="nav-link-custom">Home</a>
+                <a href="portfolio.html" class="nav-link-custom active">Portfolio</a>
+                <a href="contact.html" class="nav-link-custom">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container my-5 flex-grow-1">
+        <h2 class="text-accent mb-4">Mijn Projecten</h2>
+        <div class="row g-4">
+            <script>
+                for(let i=1; i<=6; i++) {
+                    document.write(`
+                    <div class="col-md-4">
+                        <div class="card bg-dark text-white border-secondary h-100">
+                            <img src="assets/images/project${i}.jpg" class="card-img-top" alt="Project ${i}">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-accent">IoT Project ${i}</h5>
+                                <p class="card-text small">Een innovatieve oplossing binnen de opleiding IoT_D1.</p>
+                                <a href="project.html" class="btn btn-outline-accent mt-auto">Details</a>
+                            </div>
+                        </div>
+                    </div>`);
+                }
+            </script>
+        </div>
+    </main>
+    <footer class="py-4 border-top border-secondary text-center mt-auto">
+        <p>&copy; 2026 Akan Shenses</p>
+    </footer>
+</body>
+</html>

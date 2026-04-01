@@ -1,0 +1,8 @@
+body { background-color: #020B21; color: #FFFFFF; font-family: 'Courier New', monospace; }
+.text-accent { color: #38BDF8 !important; }
+.nav-link-custom { color: #FFF; text-decoration: none; margin: 0 10px; font-weight: bold; }
+.nav-link-custom:hover, .active { color: #38BDF8; }
+.sidebar-box { background-color: #0B1930; border: 1px solid #38BDF8; }
+.btn-outline-accent { color: #38BDF8; border: 1px solid #38BDF8; }
+.btn-outline-accent:hover { background: #38BDF8; color: #020B21; }
+.card { border-color: #38BDF8 !important; }
